@@ -2,14 +2,14 @@
 
 **Anonymous Resilience Collective for Help in Emergencies**
 
-Kataloge, Bauanleitungen, Druckvorlagen und Fertigungsdaten. Alle Dateien folgen den Vorgaben aus [arche-standards](https://github.com/arche-collective/arche-standards).
+Dieses Repository enthält Kataloge, Bauanleitungen, Druckvorlagen und Fertigungsdaten. Alle Dateien entsprechen den Vorgaben aus [arche-standards](https://github.com/arche-collective/arche-standards).
 
 ## Übersicht
 
 | Datei | Inhalt |
 | --- | --- |
-| [ARCHE-Produktlinien-v3.pdf](ARCHE-Produktlinien-v3.pdf) | Bereiche, Namenssystem, Produkte |
-| [ARCHE-Teilekatalog-v1.pdf](ARCHE-Teilekatalog-v1.pdf) | 30 Halbleiter und Module mit Kennwerten, Einsatz und Herkunft |
+| [ARCHE-Produktlinien-v4.pdf](ARCHE-Produktlinien-v4.pdf) | Bereiche, Namenssystem, Produkte |
+| [ARCHE-Teilekatalog-v2.pdf](ARCHE-Teilekatalog-v2.pdf) | Halbleiter und Module mit Kennwerten, Einsatz und Herkunft |
 
 ## Ordner
 
@@ -23,8 +23,8 @@ Kataloge, Bauanleitungen, Druckvorlagen und Fertigungsdaten. Alle Dateien folgen
 
 ```
 arche-public/
-├── ARCHE-Produktlinien-v3.pdf
-├── ARCHE-Teilekatalog-v1.pdf
+├── ARCHE-Produktlinien-v4.pdf
+├── ARCHE-Teilekatalog-v2.pdf
 ├── power-systems/
 │   └── pg-1/
 ├── fabrication/
@@ -34,6 +34,6 @@ arche-public/
 
 ## Hinweis
 
-Nachbau auf eigene Verantwortung. Angaben ohne Gewähr; maßgeblich sind die Datenblätter der Hersteller. Sicherheitshinweise in den Dokumenten beachten.
+Der Nachbau erfolgt auf eigene Verantwortung. Alle Angaben ohne Gewähr; maßgeblich sind die Datenblätter der Hersteller. Die Sicherheitshinweise in den Dokumenten sind zu beachten.
 
 Eine Ausgabe von A.R.C.H.E. · Stand Dezember 2026
