@@ -2,7 +2,7 @@
 
 **A.R.C.H.E. Power Systems**
 
-Schutzplatine für Gleichspannung bis 30 V gegen Verpolung, Spannungsspitzen und Kurzschluss. Eine Platine für Ein- und Ausgang eines Spannungswandlers; am Ausgang zusammen mit einer idealen Diode (LM74700-Modul) zusätzlich gegen Rückstrom.
+Schutzplatine für Gleichspannung bis 30 V. Sie schützt vor Verpolung, Spannungsspitzen und Kurzschluss und wird am Ein- und Ausgang eines Spannungswandlers eingesetzt. Am Ausgang verhindert eine ideale Diode (LM74700-Modul) zusätzlich Rückstrom.
 
 | Datei | Inhalt |
 | --- | --- |
